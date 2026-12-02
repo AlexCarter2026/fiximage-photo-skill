@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "fiximage-photo-skill",
+  "scenario": "Scanned 1970s Creased & Faded Family Print Restoration",
+  "tool": "https://fiximage.net/remove-glare-from-photo",
+  "methodology": "https://fiximage.net/methodology",
+  "input": {
+    "source": "vintage-scan-600dpi.tif",
+    "defects": [
+      "paper-crease",
+      "yellow-cast",
+      "dust-scratches"
+    ],
+    "archivalOutput": "16bit-png"
+  },
+  "expectedQaOutcome": {
+    "facialFidelity": "high",
+    "grainBalance": "retains subtle analog character"
+  }
+}

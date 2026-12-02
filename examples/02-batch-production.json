@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "fiximage-photo-skill",
+  "scenario": "Real Estate Interior Window & Mirror Glare Cleanup",
+  "tool": "https://fiximage.net/remove-glare-from-photo",
+  "methodology": "https://fiximage.net/methodology",
+  "input": {
+    "directory": "./listing-photos",
+    "defects": [
+      "flash-glare-on-glass",
+      "haze"
+    ],
+    "format": "jpeg-q92",
+    "longEdgePx": 2400
+  },
+  "expectedQaOutcome": {
+    "straightLinesPreserved": true,
+    "noGhostReflections": true
+  }
+}

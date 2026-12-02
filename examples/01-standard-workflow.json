@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "fiximage-photo-skill",
+  "scenario": "Headshot Eyeglasses Ring-Light Glare Removal",
+  "tool": "https://fiximage.net/remove-glare-from-photo",
+  "methodology": "https://fiximage.net/methodology",
+  "input": {
+    "source": "linkedin-portrait-glare.png",
+    "defect": "eyeglasses-green-magenta-glare",
+    "preserveIdentity": true,
+    "outputSpace": "sRGB"
+  },
+  "expectedQaOutcome": {
+    "pupilAlignment": "preserved",
+    "skinTexture": "natural",
+    "colorCast": "removed"
+  }
+}
